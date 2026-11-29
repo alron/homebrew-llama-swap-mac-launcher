@@ -1,6 +1,6 @@
 cask "llama-swap-launcher" do
-  version "0.3.6"
-  sha256 "e45cbee1b579ddb10babcd7d23d8d67c4f05d79b7766df563c6db9c9086f1f19"
+  version "0.3.7"
+  sha256 "c7c0313f007c47de7d3933a8bb3c3668b66c63263b38c10b91e6ec109054062a"
 
   url "https://github.com/alron/llama-swap-mac-launcher/releases/download/v#{version}/Llama-Swap-Launcher-#{version}.zip"
   name "Llama Swap Launcher"
